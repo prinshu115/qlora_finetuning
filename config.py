@@ -1,0 +1,9 @@
+
+MODEL_NAME = "meta-llama/Llama-2-7b-hf"
+DATASET_NAME = "tatsu-lab/alpaca"
+OUTPUT_DIR = "./outputs"
+MAX_SEQ_LENGTH = 512
+BATCH_SIZE = 2
+GRADIENT_ACCUMULATION_STEPS = 4
+LEARNING_RATE = 2e-4
+EPOCHS = 2
